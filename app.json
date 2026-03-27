@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "M-Pesa Code Extractor",
+    "slug": "mpesa-code-extractor",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/mpesalogo.png",
+    "scheme": "mpesacodeextractor",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0D1117",
+        "foregroundImage": "./assets/images/mpesalogo.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.kevinmagu.mpesacodeextractor"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/mpesalogo.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#0D1117"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "8760d2ce-0bf3-4102-9580-77a59307b754"
+      }
+    },
+    "owner": "kevinmagu"
+  }
+}
